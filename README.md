@@ -53,3 +53,7 @@ For a debug panel, read raw and filtered values from `VRInputGuard.StickStates` 
 - Severe drift (above ~0.5), or drift while the stick is being touched, cannot be fully told apart from real input. That needs a hardware fix.
 - On controllers without touch sensors, holding the stick perfectly still at a small angle for a long time may be learned as drift. Learning is kept slow to limit this.
 - Button-type actions should use a press point of 0.75 or lower (the Input System default of 0.5 is fine).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Commercial and non-commercial use is permitted provided that the copyright and license notice is included in copies or substantial portions of the software.

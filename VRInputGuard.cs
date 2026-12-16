@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Fahri Aybars Barut
+
 // VRInputGuard.cs — Stick drift + trigger/button double-press protection (Unity Input System 1.7+)
 // Usage:
 //  1) Add this file to your project. The processors register themselves automatically.
