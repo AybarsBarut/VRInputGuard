@@ -1,8 +1,18 @@
 # VRInputGuard
 
+![Unity Input System 1.7+](https://img.shields.io/badge/Unity-Input%20System%201.7%2B-black) ![OpenXR and Meta Quest](https://img.shields.io/badge/XR-OpenXR%20%7C%20Meta%20Quest-blue) ![C# Script](https://img.shields.io/badge/language-C%23-green)
+
 Software protection against **thumbstick drift** and **trigger/button double presses** for VR controllers in Unity (Input System 1.7+, works with XR Interaction Toolkit, Quest and PC VR via OpenXR).
 
 It works as a filtering layer between the raw controller values and your game, so existing gameplay and XRI code does not need to change.
+
+**Türkçe Özet:** VRInputGuard, Meta Quest ve PC VR kontrolcülerinde sık görülen analog çubuk kayması (thumbstick drift) ve tetik/tuş çift basma sorunlarını Unity Input System ve OpenXR katmanında otomatik kalibrasyonla filtreleyen yazılım korumasıdır.
+
+```mermaid
+flowchart LR
+    Raw["Raw XR Controller Input"] --> Filter["VRInputGuard (StickDrift / TriggerGuard / DebouncedButton)"]
+    Filter --> XRI["Unity Input System & XRI Gameplay"]
+```
 
 ## Features
 
